@@ -1,0 +1,22 @@
+# Build artifacts
+build_setup/
+dist_setup/
+build/
+dist/
+__pycache__/
+*.spec
+*.pyc
+
+# Large binaries / local backups (distributed via GitHub Releases)
+*.exe
+*.zip
+*.rar
+*.ldb
+*.bak
+
+# Logs and local secrets
+LOGS/
+*.log
+.env
+*.token
+
