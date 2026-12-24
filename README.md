@@ -39,11 +39,9 @@
 <img src="assets/flexy-recharge.png" alt="Exemple Recharge 0795111111 - 1000 DA" width="100%" />
 
 ### Offres Opérateurs (Djezzy · Mobilis · Ooredoo)
-<p align="center">
-  <img src="assets/offres-djezzy.png" alt="Offres Djezzy" width="32%" />
-  <img src="assets/offres-mobilis.png" alt="Offres Mobilis" width="32%" />
-  <img src="assets/offres-ooredoo.png" alt="Ooredoo Storm" width="32%" />
-</p>
+<img src="assets/offres-djezzy.png" alt="Offres Djezzy" width="100%" />
+<img src="assets/offres-mobilis.png" alt="Offres Mobilis" width="100%" />
+<img src="assets/offres-ooredoo.png" alt="Offres Ooredoo" width="100%" />
 
 ### Écran de Démarrage Blanc Animé (`60 FPS`)
 <img src="assets/splash-screen.png" alt="Écran de Démarrage FleXium" width="538" />
