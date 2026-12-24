@@ -32,6 +32,9 @@
 ### Interface Principale (`FlexiumSRV`)
 <img src="assets/main-ui.png" alt="Interface Principale FleXium" width="100%" />
 
+### Interface Opérationnelle Interne (`FLEXY-ARSSELLI-STORM`)
+<img src="assets/flexy-ui.png" alt="Interface Interne Flexy FleXium v1.0.0" width="100%" />
+
 ### Écran de Démarrage Blanc Animé (`60 FPS`)
 <img src="assets/splash-screen.png" alt="Écran de Démarrage FleXium" width="538" />
 
