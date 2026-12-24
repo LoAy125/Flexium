@@ -32,8 +32,18 @@
 ### Interface Principale (`FlexiumSRV`)
 <img src="assets/main-ui.png" alt="Interface Principale FleXium" width="100%" />
 
-### Interface Opérationnelle Interne (`FLEXY-ARSSELLI-STORM`)
-<img src="assets/flexy-ui.png" alt="Interface Interne Flexy FleXium v1.0.0" width="100%" />
+### Interface Opérationnelle Interne (`Trans en attente`)
+<img src="assets/flexy-ui.png" alt="Interface Interne Flexy - Trans en attente" width="100%" />
+
+### Exemple de Recharge (`0795111111` · `1000 DA`)
+<img src="assets/flexy-recharge.png" alt="Exemple Recharge 0795111111 - 1000 DA" width="100%" />
+
+### Offres Opérateurs (Djezzy · Mobilis · Ooredoo)
+<p align="center">
+  <img src="assets/offres-djezzy.png" alt="Offres Djezzy" width="32%" />
+  <img src="assets/offres-mobilis.png" alt="Offres Mobilis" width="32%" />
+  <img src="assets/offres-ooredoo.png" alt="Ooredoo Storm" width="32%" />
+</p>
 
 ### Écran de Démarrage Blanc Animé (`60 FPS`)
 <img src="assets/splash-screen.png" alt="Écran de Démarrage FleXium" width="538" />
